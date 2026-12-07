@@ -1,0 +1,14 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Computational supplement to Characterization of graphs with second largest eigenvalue at most 1 and clique number at least 90"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Chaohui
+  - family-names: Cha
+    given-names: Hangxi
+  - family-names: Shan
+    given-names: Haiying
+version: "1.0.0"
+abstract: "Code and data for the computational verification of Propositions 2.7 and 2.8."
